@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AL-MODDER | INTERNAL NEBULA</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="login-screen" class="compact-panel">
+        <canvas class="constellation-canvas"></canvas>
+        
+        <div class="panel-content">
+            <h2 class="title glitched" data-text="AUTH ACCESS">AUTH ACCESS</h2>
+            <div class="input-box">
+                <input type="text" id="username" placeholder="Username">
+                <input type="password" id="password" placeholder="Password">
+            </div>
+            <button class="btn-neon" onclick="checkLogin()">AUTHORIZE 🚀</button>
+        </div>
+    </div>
+
+    <div id="main-dashboard" class="compact-panel" style="display: none;">
+        <canvas class="constellation-canvas"></canvas>
+
+        <div class="panel-content">
+            <div class="header-small">
+                <span>INT-NEBULA v7.0</span>
+                <span onclick="logout()" style="cursor:pointer">[OFF]</span>
+            </div>
+            
+            <div class="scroll-body">
+                <p class="label">SENDER MANUAL</p>
+                <input type="number" id="senderNum" placeholder="Ketik Nomor Pengirim...">
+                
+                <p class="label">TARGET VICTIM</p>
+                <input type="number" id="target" placeholder="Ketik Nomor Target...">
+
+                <p class="label">PAYLOAD</p>
+                <div class="bug-grid">
+                    <button class="btn-mini" onclick="selectBug(this, 'X-FORCE')">X-FORCE</button>
+                    <button class="btn-mini" onclick="selectBug(this, 'GOD-X')">GOD-X</button>
+                </div>
+
+                <div class="mini-terminal" id="terminal-content">> Int system ready...</div>
+            </div>
+            <button class="btn-neon" onclick="executeBug()">LUNCURKAN BUG 🚀</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
